@@ -1,10 +1,17 @@
 export function GameCard({ game }) {
     return (
         <article class="game-card">
+
             <h2>{game.title}</h2>
-            <p>Genre: {game.genre}</p>
-            <p>Rating: {game.rating}</p>
-            <p>Released: {game.year}</p>
+
+            <div class="game-card-header">
+                <span class="game-genre">{game.genre}</span>
+                <span class="game-year">{game.year}</span>
+                <span class="game-rating">{game.rating}</span>
+            </div>
+
+
+
         </article>
     );
 }
