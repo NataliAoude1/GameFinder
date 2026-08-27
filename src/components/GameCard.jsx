@@ -1,6 +1,7 @@
 export function GameCard({ game }) {
     return (
         <article class="game-card">
+            <img src={game.image} alt={game.title} />
 
             <h2>{game.title}</h2>
 
