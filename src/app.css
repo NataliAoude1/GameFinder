@@ -8,7 +8,7 @@ body {
 main {}
 
 h1 {
-  color: darkblue;
+  color: rgb(6, 60, 4);
   font-size: 3rem;
   margin-bottom: 15px;
   font-family: fantasy;
@@ -23,5 +23,8 @@ h1 {
 }
 
 .game-card {
+  background: rgb(106, 113, 88);
+  border: 2px solid rgb(6, 44, 1);
+  border-radius: 15px;
   padding: 20px;
 }
