@@ -1,5 +1,6 @@
 import { games } from "./data/games";
 import { GameCard } from "./components/GameCard";
+import "./app.css";
 
 export function App() {
   return (
