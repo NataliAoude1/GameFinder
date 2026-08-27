@@ -16,7 +16,7 @@ export const games = [
     },
     {
         id: 2,
-        title: "The Legend of Zelda: Breath of the Wild",
+        title: "The Legend of Zelda",
         genre: "Adventure",
         rating: 9.5,
         year: 2017,
