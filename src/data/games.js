@@ -4,6 +4,11 @@ import zeldaImage from "../assets/games/zelda.jpg"
 import genshinImage from "../assets/games/genshin.jpg"
 import fortniteImage from "../assets/games/fortnite.jpg"
 import stardewImage from "../assets/games/stardew.jpg"
+import codImage from "../assets/games/cod.jpg"
+import csImage from "../assets/games/cs.jpg"
+import cyberImage from "../assets/games/cyber.jpg"
+import lastImage from "../assets/games/last.jpg"
+import roomsImage from "../assets/games/rooms.jpg"
 
 export const games = [
     {
@@ -60,6 +65,7 @@ export const games = [
         genre: "Action",
         rating: 8.5,
         year: 2003,
+        image: codImage,
     },
 
     {
@@ -68,6 +74,7 @@ export const games = [
         genre: "RPG",
         rating: 8.5,
         year: 2020,
+        image: cyberImage,
     },
 
     {
@@ -76,6 +83,7 @@ export const games = [
         genre: "Horror",
         rating: 7.5,
         year: 2019,
+        image: roomsImage,
     },
 
     {
@@ -84,6 +92,7 @@ export const games = [
         genre: "FPS",
         rating: 9,
         year: 2012,
+        image: csImage,
     },
 
     {
@@ -92,6 +101,7 @@ export const games = [
         genre: "Action",
         rating: 9.5,
         year: 2013,
+        image: lastImage,
     },
 
     {
@@ -100,6 +110,7 @@ export const games = [
         genre: "Horror",
         rating: 9,
         year: 1996,
+
     },
 
     {
