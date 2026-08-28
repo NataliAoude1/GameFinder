@@ -12,17 +12,19 @@ export function App() {
 
   return (
     <main>
-      <h1>GameFinder</h1>
-      <p>--Find your next favorite game--</p>
+      <header>
+        <h1>GameFinder</h1>
+        <p>--Find your next favorite game--</p>
 
-      <div class="search-container">
-        <input
-          type="text"
-          placeholder="search.."
-          value={searchTerm}
-          onInput={(event) => setSearchTerm(event.target.value)}
-        />
-      </div>
+        <div class="search-container">
+          <input
+            type="text"
+            placeholder="search.."
+            value={searchTerm}
+            onInput={(event) => setSearchTerm(event.target.value)}
+          />
+        </div>
+      </header>
 
       <section class="game-list">
         {filteredGames.length > 0 ? (
