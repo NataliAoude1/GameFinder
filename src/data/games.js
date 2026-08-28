@@ -9,6 +9,16 @@ import csImage from "../assets/games/cs.jpg"
 import cyberImage from "../assets/games/cyber.jpg"
 import lastImage from "../assets/games/last.jpg"
 import roomsImage from "../assets/games/rooms.jpg"
+import evilImage from "../assets/games/evil.jpg"
+import gtaImage from "../assets/games/gta.jpg"
+import hollowImage from "../assets/games/hollow.jpg"
+import overImage from "../assets/games/over.jpg"
+import portalImage from "../assets/games/portal.jpg"
+import redImage from "../assets/games/red.jpg"
+import terrImage from "../assets/games/terr.jpg"
+import usImage from "../assets/games/us.jpg"
+import ringImage from "../assets/games/ring.jpg"
+import deadImage from "../assets/games/dead.jpg"
 
 export const games = [
     {
@@ -110,6 +120,7 @@ export const games = [
         genre: "Horror",
         rating: 9,
         year: 1996,
+        image: evilImage,
 
     },
 
@@ -119,6 +130,7 @@ export const games = [
         genre: "Action",
         rating: 9.5,
         year: 2010,
+        image: redImage,
     },
 
     {
@@ -127,6 +139,7 @@ export const games = [
         genre: "Action",
         rating: 9.5,
         year: 2013,
+        image: gtaImage,
     },
 
     {
@@ -135,6 +148,7 @@ export const games = [
         genre: "RPG",
         rating: 10,
         year: 2022,
+        image: ringImage,
     },
 
     {
@@ -143,6 +157,7 @@ export const games = [
         genre: "Adventure",
         rating: 6.5,
         year: 2017,
+        image: hollowImage,
     },
 
     {
@@ -151,6 +166,7 @@ export const games = [
         genre: "Adventure",
         rating: 7.3,
         year: 2011,
+        image: terrImage,
     },
 
     {
@@ -159,6 +175,7 @@ export const games = [
         genre: "Party",
         rating: 7.1,
         year: 2018,
+        image: usImage,
     },
 
     {
@@ -167,6 +184,7 @@ export const games = [
         genre: "FPS",
         rating: 8.5,
         year: 2016,
+        image: overImage,
     },
 
     {
@@ -175,6 +193,7 @@ export const games = [
         genre: "Horror",
         rating: 8.5,
         year: 2016,
+        image: deadImage,
     },
 
     {
@@ -183,5 +202,6 @@ export const games = [
         genre: "Puzzle",
         rating: 5.5,
         year: 2007,
+        image: portalImage,
     },
 ];
