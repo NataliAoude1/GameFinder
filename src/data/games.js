@@ -54,4 +54,123 @@ export const games = [
         year: 2022,
         image: persona5Image,
     },
+    {
+        id: 7,
+        title: "Call of Duty",
+        genre: "Action",
+        rating: 8.5,
+        year: 2003,
+    },
+
+    {
+        id: 8,
+        title: "Cyberpunk 2077",
+        genre: "RPG",
+        rating: 8.5,
+        year: 2020,
+    },
+
+    {
+        id: 9,
+        title: "Backrooms",
+        genre: "Horror",
+        rating: 7.5,
+        year: 2019,
+    },
+
+    {
+        id: 10,
+        title: "Counter-Strike",
+        genre: "FPS",
+        rating: 9,
+        year: 2012,
+    },
+
+    {
+        id: 11,
+        title: "The Last of Us",
+        genre: "Action",
+        rating: 9.5,
+        year: 2013,
+    },
+
+    {
+        id: 12,
+        title: "Resident Evil",
+        genre: "Horror",
+        rating: 9,
+        year: 1996,
+    },
+
+    {
+        id: 13,
+        title: "Red Dead Redemption",
+        genre: "Action",
+        rating: 9.5,
+        year: 2010,
+    },
+
+    {
+        id: 14,
+        title: "Grand Theft Auto V",
+        genre: "Action",
+        rating: 9.5,
+        year: 2013,
+    },
+
+    {
+        id: 15,
+        title: "Elden Ring",
+        genre: "RPG",
+        rating: 10,
+        year: 2022,
+    },
+
+    {
+        id: 16,
+        title: "Hollow Knight",
+        genre: "Adventure",
+        rating: 6.5,
+        year: 2017,
+    },
+
+    {
+        id: 17,
+        title: "Terraria",
+        genre: "Adventure",
+        rating: 7.3,
+        year: 2011,
+    },
+
+    {
+        id: 18,
+        title: "Among Us",
+        genre: "Party",
+        rating: 7.1,
+        year: 2018,
+    },
+
+    {
+        id: 19,
+        title: "Overwatch",
+        genre: "FPS",
+        rating: 8.5,
+        year: 2016,
+    },
+
+    {
+        id: 20,
+        title: "Dead by Daylight",
+        genre: "Horror",
+        rating: 8.5,
+        year: 2016,
+    },
+
+    {
+        id: 21,
+        title: "Portal",
+        genre: "Puzzle",
+        rating: 5.5,
+        year: 2007,
+    },
 ];
