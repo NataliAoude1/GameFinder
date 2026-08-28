@@ -10,9 +10,6 @@ export function GameCard({ game }) {
                 <span class="game-year">{game.year}</span>
                 <span class="game-rating">{game.rating}</span>
             </div>
-
-
-
         </article>
     );
 }
